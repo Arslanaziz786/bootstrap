@@ -1,0 +1,37 @@
+.container{
+    border: 4px solid black;
+    
+}
+.row{
+    /* border: 4px solid gray; */
+}
+.col-12,.col-8,.col-4{
+    /* border: 4px solid green; */
+}
+/* .col-8,.col-4{
+    border: 4px solid green;
+} */
+#header{
+    background: olivedrab;
+    padding: 10px 10px 10px ;
+}
+#menue{
+background: palegreen;
+padding: 3px o;
+}
+#sidebar{
+background: greenyellow;
+}
+#footer{
+background: pink;
+}
+body{
+    background: gray;
+}
+#menue ul{
+list-style: none;
+margin: 0;
+}
+#menue ul li{
+    display: inline-block;
+}
